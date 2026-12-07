@@ -306,5 +306,53 @@
     "entry": "https://x.com/KFC_jp",
     "direct": false,
     "postStyle": "repost"
+  },
+  {
+    "id": "futaba-dandy-quo-202612",
+    "name": "ダンディー QUOカード",
+    "owner": "フタバ食品",
+    "handle": "",
+    "prize": "オリジナルQUOカード1,000円分",
+    "winners": 500,
+    "end": "2026-12-13T23:59:59+09:00",
+    "result": "",
+    "how": "公式フォーム。応募時に住所・氏名・電話番号・メールアドレス・性別・年齢の入力が必要。1人1回",
+    "free": true,
+    "after": false,
+    "url": "https://www.bakizaku-dandy.jp/",
+    "entry": "https://www.bakizaku-dandy.jp/",
+    "direct": false
+  },
+  {
+    "id": "sangaria-monthly-202612",
+    "name": "サンガリア 12月のプレゼント",
+    "owner": "日本サンガリア",
+    "handle": "",
+    "prize": "まろやかココア190g缶 1ケース",
+    "winners": 10,
+    "end": "2026-12-31T23:59:59+09:00",
+    "result": "",
+    "how": "公式フォームで商品への意見・感想を回答。応募時に住所・氏名・電話番号の入力が必要。1人1回",
+    "free": true,
+    "after": false,
+    "url": "https://sangaria.co.jp/campaign-top/present/",
+    "entry": "https://sangaria.co.jp/campaign-top/present/",
+    "direct": false
+  },
+  {
+    "id": "anpanman-christmas-toys-2026",
+    "name": "アンパンマン クリスマスおもちゃ特集",
+    "owner": "アンパンマンポータルサイト",
+    "handle": "",
+    "prize": "アンパンマンのおもちゃ4種から希望の1点",
+    "winners": 20,
+    "end": "2026-12-25T23:59:59+09:00",
+    "result": "",
+    "how": "公式アンケート。応募時に住所・氏名・電話番号・年代・性別、お子様の性別と年齢の入力が必要",
+    "free": true,
+    "after": false,
+    "url": "https://www.anpanman.jp/otanoshimi/column/ot24u45n412yxngu.html",
+    "entry": "https://www.anpanman.jp/otanoshimi/column/ot24u45n412yxngu.html",
+    "direct": false
   }
 ]
