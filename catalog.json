@@ -364,15 +364,16 @@
     "winners": 30,
     "end": "2026-12-20T23:59:59+09:00",
     "result": "2026-12-25",
-    "how": "公開Xでフォロー＋対象投稿を引用。感想・期待などのコメントに2つの指定タグを付ける。未利用でも応募可。DM受信後5日以内に返信",
+    "how": "公開Xでフォロー＋対象投稿を引用。感想・期待などのコメントに #ABLENETクリスマスキャンペーン と #PR を付ける。未利用でも応募可。DM受信後5日以内に返信",
     "free": true,
     "after": true,
     "url": "https://www.ablenet.jp/news/#20261201",
     "entry": "https://x.com/ABLENET_server/status/2127591022184239199",
     "direct": true,
     "postStyle": "custom",
-    "requiredTag": "#ABLENETクリスマスキャンペーン #PR",
-    "draftPrompt": "使ってみたい用途や期待を自分の言葉で。利用したことがない場合は利用したとは書かない。"
+    "requiredTag": "#ABLENETクリスマスキャンペーン",
+    "requiredText": "#ABLENETクリスマスキャンペーン #PR",
+    "draftPrompt": "使ってみたい用途や期待を自分の言葉で。利用したことがない場合は利用したとは書かない。本文に #PR を入れてください（もう一方のタグはコピー時に追加）。"
   },
   {
     "id": "decoratewitch-amazon-x-202612",
@@ -658,7 +659,7 @@
     "url": "https://depaco.daimaru-matsuzakaya.jp/shop/pages/snscampaign_bestcosme2612.aspx",
     "entry": "https://depaco.daimaru-matsuzakaya.jp/shop/pages/snscampaign_bestcosme2612.aspx",
     "direct": false,
-    "postStyle": "quote",
+    "postStyle": "custom",
     "draftPrompt": "公式ページの受賞アイテムから気になるコスメと、その理由をひとこと。"
   },
   {
