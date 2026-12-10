@@ -1085,5 +1085,22 @@
     "entry": "https://x.com/kirin_soccer_nc/status/2128374183327600901",
     "direct": true,
     "postStyle": "repost"
+  },
+  {
+    "id": "bandainamco-cokeon-xmas-202612",
+    "name": "ガシャポン クリスマスプレゼント",
+    "owner": "バンダイナムコエクスペリエンス",
+    "handle": "",
+    "prize": "Coke ON ドリンクチケット3枚",
+    "winners": 1225,
+    "end": "2026-12-25T23:59:00+09:00",
+    "result": "",
+    "how": "公式ページの案内に沿って対象のX公式アカウントをフォローし、当日分の対象投稿をリポスト。投稿の画像をタップして結果を確認。毎日応募可。住所入力不要。引き換えにはCoke ONアプリが必要。",
+    "free": true,
+    "after": true,
+    "url": "https://bandainamco-am.co.jp/others/capsule-toy-store/topics/2026Xmas_cp.html",
+    "entry": "https://bandainamco-am.co.jp/others/capsule-toy-store/topics/2026Xmas_cp.html",
+    "direct": true,
+    "postStyle": "repost"
   }
 ]
