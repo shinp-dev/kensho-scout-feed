@@ -1238,5 +1238,60 @@
     "direct": true,
     "free": true,
     "after": false
+  },
+  {
+    "id": "baj-battery-quiz-2026",
+    "name": "電池工業会 電池月間PRキャンペーンクイズ",
+    "owner": "電池工業会",
+    "prize": "JCBギフトカード5万円（5名）・QUOカード1,000円分（100名）",
+    "winners": 105,
+    "end": "2026-12-31T23:59:59+09:00",
+    "how": "電池の正しい使い方について公式クイズに回答。国内在住、1人1回。応募時に氏名・郵便番号・住所・メールアドレスが必須。発送は2月下旬予定。",
+    "after": false,
+    "url": "https://www.baj.or.jp/public_relations/battery-quiz/index.html",
+    "entry": "https://www.baj.or.jp/public_relations/battery-quiz/index.php",
+    "direct": true,
+    "free": true
+  },
+  {
+    "id": "timedia-sudoku-202612",
+    "name": "超絶難問ナンプレ 12月・名人レベル",
+    "owner": "タイムインターメディア",
+    "prize": "Amazonギフト券1,000円分",
+    "winners": 3,
+    "end": "2026-12-31T23:59:59+09:00",
+    "how": "12月のナンプレを解いて公式フォームに回答。名前またはX IDとメールアドレスを入力。応募時に住所不要。Xフォロー・リポストは任意の追加条件。国内在住、月1回。",
+    "after": true,
+    "url": "https://www.timedia.co.jp/news/20261201-puzzle12/",
+    "entry": "https://www.timedia.co.jp/puzzle/puzzle-202612/",
+    "direct": true,
+    "free": true
+  },
+  {
+    "id": "jcsa-shopping-senryu-2026",
+    "name": "チェーンストアお買い物川柳 2026",
+    "owner": "日本チェーンストア協会",
+    "prize": "一般大賞10万円×10・優秀賞2万円×40。応募者抽選で商品詰め合わせ×1,000（ほか小学生の部あり）",
+    "end": "2026-12-20T23:59:00+09:00",
+    "how": "国内在住のアマチュア対象。買い物の思い出を本人が詠んだ未発表の川柳で応募。生成AI作品は不可。応募時に住所が必要。入賞作と氏名またはペンネーム・都道府県が公開され、入賞作の著作権は協会に帰属。",
+    "after": false,
+    "url": "https://senryu.jcsa.gr.jp/",
+    "entry": "https://www17.webcas.net/form/pub/jca/senryu",
+    "direct": true,
+    "free": true
+  },
+  {
+    "id": "fujipan-ururich-line-202612",
+    "name": "フジパン 潤rich「答えて応募」",
+    "owner": "フジパン",
+    "prize": "星野リゾート宿泊ギフト券10万円相当",
+    "winners": 10,
+    "end": "2026-12-31T23:59:00+09:00",
+    "how": "公式LINEを友だち追加し、「答えて応募」のクイズに回答。応募時は購入・レシート・住所入力不要。1日1回、その場で結果。別枠の「買って応募」は対象外。",
+    "after": true,
+    "url": "https://fujipan.co.jp/news/054953.html",
+    "entry": "https://cp-page.com/lp/fujipan/uru26win/index.html",
+    "direct": false,
+    "free": true
   }
 ]
