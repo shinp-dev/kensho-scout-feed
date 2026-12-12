@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:36:37Z",
-  "catalogSha256": "bda58fd297626dd071988cddf7875e1178d26467c8fbb45fc50cd005ca8233cb",
+  "updatedAt": "2026-12-12T05:08:31Z",
+  "catalogSha256": "e37e583c6f4747eaaf43202503027b594d4972884921c72fdca48efe9a396b20",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -563,6 +563,36 @@
       "actions": [
         "line",
         "quiz"
+      ]
+    },
+    "toshocard-book-quiz-202612": {
+      "address": "unknown",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "kyoto-dayori-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "comment",
+        "form"
+      ]
+    },
+    "saitama-dayori-web-quiz-202612": {
+      "address": "unknown",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "keycoffee-community-service-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "post",
+        "comment"
       ]
     }
   }

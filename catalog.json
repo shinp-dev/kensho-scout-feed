@@ -1293,5 +1293,61 @@
     "entry": "https://cp-page.com/lp/fujipan/uru26win/index.html",
     "direct": false,
     "free": true
+  },
+  {
+    "id": "toshocard-book-quiz-202612",
+    "name": "図書カードNEXT 12月の読書クイズ",
+    "owner": "日本図書普及",
+    "prize": "図書カードNEXTネットギフト2,000円分",
+    "winners": 30,
+    "end": "2027-01-04T23:59:59+09:00",
+    "how": "『フロムヴィレッジ』を題材にしたクイズ。捜査先の県名を答える。国内在住、月1回。1月4日着信締切（時刻の明記なし）。当選分はメールで送付。住所欄の要否は未確認。",
+    "url": "https://www.toshocard.com/booktopics/quiz/",
+    "entry": "https://www.toshocard.com/booktopics/quiz/",
+    "free": true,
+    "after": false,
+    "direct": false
+  },
+  {
+    "id": "kyoto-dayori-quiz-202612",
+    "name": "きょうと府民だより 12月号 クイズ＆プレゼント",
+    "owner": "京都府",
+    "prize": "天橋立ハムのギフトセット（10人）／図書カード500円分（20人）",
+    "winners": 30,
+    "end": "2026-12-15T23:59:59+09:00",
+    "how": "12月号特集1からキーワードを答える（答え：人権）。住所・氏名・年齢・電話番号・今月号をきっかけに行動したことや予定を入力。投稿コメントが匿名掲載される場合あり。発送で発表。",
+    "url": "https://www.pref.kyoto.jp/koho/dayori/quiz.html",
+    "entry": "https://apply.e-tumo.jp/pref-kyoto-u/offer/userLoginDispNon?tempSeq=3361&accessFrom=",
+    "free": true,
+    "after": false,
+    "direct": false
+  },
+  {
+    "id": "saitama-dayori-web-quiz-202612",
+    "name": "彩の国だより 12月号 WEB版限定クイズ",
+    "owner": "埼玉県",
+    "prize": "みよしそばの里詰め合わせ（10人）／秩父ワイン3本（5人）／サイボクのロースハム詰め合わせ（5人）",
+    "winners": 20,
+    "end": "2026-12-15T23:59:59+09:00",
+    "how": "WEB版12月号の3問に○×で答えて電子申請。通常版のクイズとは別枠。利用者登録せずに応募可。住所欄の要否は公式フォームで確認。",
+    "url": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p13.html",
+    "entry": "https://apply.e-tumo.jp/pref-saitama-u/offer/offerList_detail?tempString=sainokunidayoriWEB",
+    "free": true,
+    "after": false,
+    "direct": false
+  },
+  {
+    "id": "keycoffee-community-service-202612",
+    "name": "キーコーヒー 期待する接客アイデア募集",
+    "owner": "キーコーヒー",
+    "prize": "ドリップ オン Winter Limited トラジャブレンド",
+    "winners": 30,
+    "end": "2026-12-31T23:59:00+09:00",
+    "how": "ファンコミュニティの対象ルームで直営店に期待する接客を投稿。店舗未利用でも参加可。当選条件として会員情報への住所登録が必要。賞品の発送をもって発表。",
+    "url": "https://www.keycoffee.pro/community/campaign/detail/2026dec2",
+    "entry": "https://www.keycoffee.pro/community/campaign/detail/2026dec2",
+    "free": true,
+    "after": false,
+    "direct": false
   }
 ]
