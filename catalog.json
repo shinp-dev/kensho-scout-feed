@@ -1182,5 +1182,61 @@
     "url": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
     "entry": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
     "direct": false
+  },
+  {
+    "id": "kyushu-qdh-quiz-2026-late-autumn",
+    "name": "九州電気保安協会「電気と保安」晩秋号クイズ",
+    "owner": "九州電気保安協会",
+    "prize": "QUOカード1,000円分",
+    "winners": 10,
+    "end": "2026-12-31T23:59:59+09:00",
+    "how": "公式サイトで晩秋号を読み、誌面のクイズとアンケートに回答。応募時に郵便番号・住所・氏名・メールアドレス・年代の入力が必要。",
+    "url": "https://www.kyushu-qdh.jp/quiz/",
+    "entry": "https://www.kyushu-qdh.jp/quiz/",
+    "direct": false,
+    "free": true,
+    "after": false
+  },
+  {
+    "id": "chiba-dayori-crossword-202612",
+    "name": "ちば県民だより 12月号クロスワード",
+    "owner": "千葉県",
+    "prize": "特製QUOカード",
+    "winners": 50,
+    "end": "2026-12-15T23:59:00+09:00",
+    "how": "12月号のクロスワードを解いて、記事の感想と対象記事を添えて応募。応募は1人1回。郵便番号・住所・氏名・年齢層が必要。",
+    "url": "https://www.pref.chiba.lg.jp/kouhou/kenmindayori/r8/r8-12/documents/8.pdf",
+    "entry": "https://www.pref.chiba.lg.jp/kouhou/kenmindayori/quiz.html",
+    "direct": false,
+    "free": true,
+    "after": false
+  },
+  {
+    "id": "hyogo-dayori-quiz-202612",
+    "name": "GOKOKU県民だより兵庫 12月号プレゼントクイズ",
+    "owner": "兵庫県",
+    "prize": "チョコレート5種（1人）／日めくりカレンダー（10人）／トートバッグ（5人）",
+    "winners": 16,
+    "end": "2026-12-15T23:59:00+09:00",
+    "how": "12月号のモルックの記事をヒントに解答し、希望賞品と感想を入力。Web応募には郵便番号・住所・氏名・ふりがな・電話・メールアドレスが必要。",
+    "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2612/quiz.html",
+    "entry": "https://apply.e-tumo.jp/pref-hyogo-u/offer/userLoginDispNon?accessFrom=&tempSeq=7181",
+    "direct": true,
+    "free": true,
+    "after": false
+  },
+  {
+    "id": "oishii-yamagata-shonai-202612",
+    "name": "おいしい山形 12月のアンケートプレゼント",
+    "owner": "おいしい山形推進機構事務局",
+    "prize": "やまがた庄内浜の海の幸（庄内の干物5品）",
+    "winners": 5,
+    "end": "2026-12-31T23:59:59+09:00",
+    "how": "県産農産物などのアンケートに回答。応募は1人1回、ファンクラブ登録は任意。応募時に氏名・郵便番号・住所・メールアドレス・電話番号・年齢が必要。当選案内は1月中旬ごろ。",
+    "url": "https://nmai.org/present.html",
+    "entry": "https://ss.nmai.org/enquete_pre_0812.html",
+    "direct": true,
+    "free": true,
+    "after": false
   }
 ]
