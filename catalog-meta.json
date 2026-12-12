@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12T00:36:37Z",
+  "catalogSha256": "bda58fd297626dd071988cddf7875e1178d26467c8fbb45fc50cd005ca8233cb",
+  "items": {
+    "kao-fullmoon-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "phiten-recovery-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "departinfo-81": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post"
+      ]
+    },
+    "ishiya-can-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post",
+        "comment"
+      ]
+    },
+    "sanipak-christmas-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "fuji-winter-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "docomo-dpoint-x-2026": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "follow",
+        "post"
+      ]
+    },
+    "yotsuba-milk-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post"
+      ]
+    },
+    "oxo-pop-container-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "like",
+        "other"
+      ]
+    },
+    "prince-hiroshima-stay-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "like"
+      ]
+    },
+    "andrews-eggtart-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "mzine-lightsum-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "seibu-fukui-christmas-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "marunouchi-harry-potter-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post",
+        "photo"
+      ]
+    },
+    "jtb-xmas-2026-quo": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "bikkuri-donkey-mankitsu-r1-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "press-butter-sand-holiday-r2-202612": {
+      "address": "none",
+      "actions": [
+        "repost",
+        "comment"
+      ]
+    },
+    "kfc-francfranc-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "futaba-dandy-quo-202612": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "sangaria-monthly-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "anpanman-christmas-toys-2026": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "ablenet-christmas-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post",
+        "comment"
+      ]
+    },
+    "decoratewitch-amazon-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "jrc-akita-heartla-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "asap-inuyama-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "seibu-ikeb-xmas-wreath-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "jema-kanki-quiz-2026": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "mynavi-kitkat-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "sylvanian-santa-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post"
+      ]
+    },
+    "asahigf-year-end-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "occ21-christmas-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "povo-merikuri-x-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "tokusengai-heater-202612": {
+      "address": "none",
+      "actions": [
+        "form"
+      ]
+    },
+    "tokusengai-tsujiri-202612": {
+      "address": "none",
+      "actions": [
+        "form"
+      ]
+    },
+    "tokusengai-bathclean-202612": {
+      "address": "none",
+      "actions": [
+        "form"
+      ]
+    },
+    "sushiro-salmon-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "like",
+        "repost"
+      ]
+    },
+    "saison-reward-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "fmv-quiz-202612": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "quiz"
+      ]
+    },
+    "depaco-bestcosme-2026winter": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post",
+        "comment"
+      ]
+    },
+    "denroku-peanut-choco-202612": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "mantenya-salt-chocolate-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "rakuten-kadenselect-favorite-202612": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "other"
+      ]
+    },
+    "topvalu-machigainai-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "kurasushi-kodawari-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post"
+      ]
+    },
+    "icecream-japan-winter-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "like"
+      ]
+    },
+    "aktio-line-construction-toys-202612": {
+      "address": "none",
+      "actions": [
+        "line",
+        "survey"
+      ]
+    },
+    "shiseido-reward-cosme-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post"
+      ]
+    },
+    "universal-virtual-quo-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "post"
+      ]
+    },
+    "jpbank-haricho-santa-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "kao-curel-winter-202612": {
+      "address": "none",
+      "actions": [
+        "survey",
+        "other"
+      ]
+    },
+    "toynes-santa-202612": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "kracie-assortment-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "okashi-navi-quiz-2026": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "mysony-points-202612": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "kdh-elechan-giftee-20261112": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "lg-styler-premium-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "hisamitsu-feitas-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "ja-kyosai-harvest-2026": {
+      "address": "required",
+      "actions": [
+        "other",
+        "form"
+      ]
+    },
+    "biscuit-festival-2027": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "hugkum-people-pythagoras-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "nippon-petfood-combopure-202612": {
+      "address": "none",
+      "actions": [
+        "other"
+      ]
+    },
+    "hakata-salt-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "aomorimai-survey-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "tfal-france-quiz-2026": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "kirin-victory-headband-round12-2026": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "bandainamco-cokeon-xmas-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "jaf-mate-cross-202612": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "quiz"
+      ]
+    },
+    "saga-dayori-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "comment",
+        "form"
+      ]
+    },
+    "epinard-nasu-quiz-202612": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "softbank-stock-quiz-202612-round1": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "survey",
+        "other"
+      ]
+    },
+    "saitama-dayori-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "kyushu-qdh-quiz-2026-late-autumn": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "chiba-dayori-crossword-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "comment",
+        "form"
+      ]
+    },
+    "hyogo-dayori-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "comment",
+        "form"
+      ]
+    },
+    "oishii-yamagata-shonai-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "baj-battery-quiz-2026": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "timedia-sudoku-202612": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "jcsa-shopping-senryu-2026": {
+      "address": "required",
+      "actions": [
+        "creative",
+        "form"
+      ]
+    },
+    "fujipan-ururich-line-202612": {
+      "address": "none",
+      "actions": [
+        "line",
+        "quiz"
+      ]
+    }
+  }
+}
