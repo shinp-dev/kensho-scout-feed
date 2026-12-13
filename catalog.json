@@ -1349,5 +1349,61 @@
     "free": true,
     "after": false,
     "direct": false
+  },
+  {
+    "id": "ja-kikuchi-christmas-quiz-202612",
+    "name": "JA菊池 サンタのプレゼント探し",
+    "owner": "JA菊池",
+    "prize": "「和王」ロースすきやき用",
+    "winners": 2,
+    "end": "2026-12-20T23:59:00+09:00",
+    "how": "公式サイトの8ページを巡ってキーワードを集め、フォームで回答。応募時に氏名、郵便番号・住所、電話番号、年代が必須。",
+    "url": "https://jakikuchi.jp/178562.html",
+    "entry": "https://jakikuchi.jp/quiz-entry",
+    "free": true,
+    "after": false,
+    "direct": false
+  },
+  {
+    "id": "ja-shiniwate-quiz-202612",
+    "name": "JA新いわて 写真の変化を探すクイズ",
+    "owner": "JA新いわて",
+    "prize": "冬アスパラガス400g",
+    "winners": 2,
+    "end": "2027-01-10T23:59:00+09:00",
+    "how": "公式ページで写真を再生し、変化した箇所の数を回答。1月10日必着、時刻の明記なし。応募時に氏名・ふりがな、年齢、郵便番号・住所、電話番号、メールアドレスが必須。感想は任意。",
+    "url": "https://www.jaiwate.or.jp/shin-iwate/present/",
+    "entry": "https://www.jaiwate.or.jp/shin-iwate/present/oubo/",
+    "free": true,
+    "after": false,
+    "direct": false
+  },
+  {
+    "id": "ja-saga-beef-quiz-202612",
+    "name": "JAさが 佐賀牛の3問クイズ",
+    "owner": "JAさが",
+    "prize": "佐賀牛モモしゃぶ・すき焼用300g",
+    "winners": 5,
+    "end": "2026-12-31T17:00:00+09:00",
+    "how": "公式の肉牛紹介を読んで3問に回答。国内在住・一人一回。応募時に都道府県、年代、性別、連絡用メールアドレスが必須（フリーメール不可）。番地等の住所入力は不要。締切は12月31日17時予定。",
+    "url": "https://jasaga.or.jp/present/",
+    "entry": "https://jasaga.or.jp/present/",
+    "free": true,
+    "after": true,
+    "direct": false
+  },
+  {
+    "id": "farm-fukuoka-kiku-quiz-202612",
+    "name": "ファームステーションふくおか 旬のクイズ",
+    "owner": "福岡県農林水産物ブランド化推進協議会",
+    "prize": "八女電照菊のブーケ",
+    "winners": 5,
+    "end": "2026-12-31T23:59:00+09:00",
+    "how": "公式カタログをヒントに菊とキウイの2問に回答し、アンケートフォームから一人一回応募。応募時に氏名、年齢、郵便番号・都道府県・住所、メールが必須。本人に連絡できる電話番号を記入するよう案内あり。",
+    "url": "https://www.fs-fukuoka.com/enjoy/present",
+    "entry": "https://www.fs-fukuoka.com/enjoy/present",
+    "free": true,
+    "after": false,
+    "direct": false
   }
 ]
