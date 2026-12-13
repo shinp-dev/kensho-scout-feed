@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T05:07:13Z",
-  "catalogSha256": "220cad624b22c1f8e7144a147ba4cf6b4d7397e5ad3c91e03ad47da60bde3fea",
+  "updatedAt": "2026-12-13T21:58:56Z",
+  "catalogSha256": "826bd580728081988494da496d5a16af85c6d263821a58795a9e358fa6608488",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -669,6 +669,45 @@
         "follow",
         "repost",
         "other"
+      ]
+    },
+    "ksdh-hoan-quiz-20261112": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "comment",
+        "form"
+      ]
+    },
+    "fujisan-christmas-web-202612": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "hochan-denki-keyword-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "comment",
+        "form"
+      ]
+    },
+    "tfm-brand-new-link-202612": {
+      "address": "required",
+      "actions": [
+        "comment",
+        "form"
+      ]
+    },
+    "zenkeijikyo-video-quiz-2026": {
+      "address": "unknown",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
       ]
     }
   }
