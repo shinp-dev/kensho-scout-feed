@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:08:31Z",
-  "catalogSha256": "e37e583c6f4747eaaf43202503027b594d4972884921c72fdca48efe9a396b20",
+  "updatedAt": "2026-12-13T00:04:12Z",
+  "catalogSha256": "8adac271071ed0652de6d8dba1375de5647b1518a24678322813fc5bd453fa9d",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -593,6 +593,35 @@
         "membership",
         "post",
         "comment"
+      ]
+    },
+    "ja-kikuchi-christmas-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "ja-shiniwate-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "ja-saga-beef-quiz-202612": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "farm-fukuoka-kiku-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
       ]
     }
   }
