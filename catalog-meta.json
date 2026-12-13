@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T00:04:12Z",
-  "catalogSha256": "8adac271071ed0652de6d8dba1375de5647b1518a24678322813fc5bd453fa9d",
+  "updatedAt": "2026-12-13T05:07:13Z",
+  "catalogSha256": "220cad624b22c1f8e7144a147ba4cf6b4d7397e5ad3c91e03ad47da60bde3fea",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -622,6 +622,53 @@
         "quiz",
         "survey",
         "form"
+      ]
+    },
+    "second-street-week-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "lg-gram-14-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "hachi-pasta-quo-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "boatrace-sg-grand-prix-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost"
+      ]
+    },
+    "urbanand-christmas-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
+      ]
+    },
+    "earthat-christmas-x-202612": {
+      "address": "none",
+      "actions": [
+        "follow",
+        "repost",
+        "other"
       ]
     }
   }
