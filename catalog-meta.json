@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:58:56Z",
-  "catalogSha256": "826bd580728081988494da496d5a16af85c6d263821a58795a9e358fa6608488",
+  "updatedAt": "2026-12-14T00:03:52Z",
+  "catalogSha256": "68c86e62886e7bae29e7b6a7aff35411f41c307ff169ce530f41a7fef50a981e",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -704,6 +704,21 @@
     },
     "zenkeijikyo-video-quiz-2026": {
       "address": "unknown",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "ja-sakai-komeru-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "ja-ichikawa-midori-quiz-202612": {
+      "address": "required",
       "actions": [
         "quiz",
         "survey",
