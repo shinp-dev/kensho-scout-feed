@@ -1577,5 +1577,34 @@
     "free": true,
     "after": false,
     "direct": false
+  },
+  {
+    "id": "ja-sakai-komeru-quiz-202612",
+    "name": "JA堺市 コメルくんの12月クイズ",
+    "owner": "JA堺市",
+    "prize": "ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせ",
+    "winners": 3,
+    "end": "2026-12-25T23:59:59+09:00",
+    "result": "2027-01-08",
+    "how": "食農探検隊の記事をヒントにミツバの3択クイズ。国内に住所がある個人、1問につき1人1回。応募時に氏名・住所・電話・メール必須。賞品発送・当選者発表等に使用。12月25日締切（時刻の記載なし）。",
+    "url": "https://www.ja-sakai.or.jp/tanken/present/",
+    "entry": "https://www.ja-sakai.or.jp/tanken/present/entry-form/",
+    "free": true,
+    "after": false,
+    "direct": true
+  },
+  {
+    "id": "ja-ichikawa-midori-quiz-202612",
+    "name": "JAいちかわ みどりの風 12月号まちがいさがし",
+    "owner": "市川市農業協同組合",
+    "prize": "農協全国商品券1,000円分",
+    "winners": 10,
+    "end": "2027-01-12T23:59:59+09:00",
+    "how": "公開会報のイラストで相違点を5つ探し、アンケートに回答。応募時に氏名・住所・電話が必要（発送・応募者集計用）。誌面のQRからWeb応募、または掲載の応募用紙でFAX等。1月12日必着・時刻の明記なし。",
+    "url": "https://www.ja-ichikawashi.or.jp/wp-content/uploads/2025/12/9b2ee10951fbb3d13474e9a7f0ff6dde.pdf#page=9",
+    "entry": "https://www.ja-ichikawashi.or.jp/wp-content/uploads/2025/12/9b2ee10951fbb3d13474e9a7f0ff6dde.pdf#page=9",
+    "free": true,
+    "after": false,
+    "direct": false
   }
 ]
