@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T00:03:52Z",
-  "catalogSha256": "68c86e62886e7bae29e7b6a7aff35411f41c307ff169ce530f41a7fef50a981e",
+  "updatedAt": "2026-12-14T21:50:01Z",
+  "catalogSha256": "9565411b91a22bf4985105b8485350fb6c02d2303c149e1b392d74abd8d950ac",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -720,6 +720,54 @@
     "ja-ichikawa-midori-quiz-202612": {
       "address": "required",
       "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "nagaokakyo-life-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "fukushima-fukuwarai-video-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "kaden-award-vote-2026-2027": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "comment",
+        "form"
+      ]
+    },
+    "yomeruba-friendship-survey-202612": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "survey",
+        "form"
+      ]
+    },
+    "yomeruba-newyear-2027": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "survey",
+        "form"
+      ]
+    },
+    "elleair-member-quiz-202612": {
+      "address": "unknown",
+      "actions": [
+        "membership",
         "quiz",
         "survey",
         "form"
