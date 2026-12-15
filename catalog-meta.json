@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:05:56Z",
-  "catalogSha256": "a4cfcde853c713640d54728e27139488711a90013247538ae5fd3838590a14cf",
+  "updatedAt": "2026-12-15T22:20:46Z",
+  "catalogSha256": "b4f5ffee27d619fdfaaaa22e29424b29cefec8149fa65d7e7c9102f3ccf3e2e7",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -801,6 +801,34 @@
       "actions": [
         "quiz",
         "form"
+      ]
+    },
+    "akan-crane-quiz-2027": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "wacoal-fashion-survey-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "survey"
+      ]
+    },
+    "note-questionbox-yearend-2026": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "post"
+      ]
+    },
+    "kagome-product-award-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "survey"
       ]
     }
   }
