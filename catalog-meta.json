@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T21:50:01Z",
-  "catalogSha256": "9565411b91a22bf4985105b8485350fb6c02d2303c149e1b392d74abd8d950ac",
+  "updatedAt": "2026-12-15T00:04:23Z",
+  "catalogSha256": "24642aaed89701818e9476a06e6c5db8366824cd627b2961bf9f05108758fd51",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -770,6 +770,35 @@
         "membership",
         "quiz",
         "survey",
+        "form"
+      ]
+    },
+    "tarui-koho-quiz-202612": {
+      "address": "unknown",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "kumagaya-shiho-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "8020-oral-survey-202611": {
+      "address": "none",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "cookingsalt-50th-quiz-2026": {
+      "address": "required",
+      "actions": [
+        "quiz",
         "form"
       ]
     }
