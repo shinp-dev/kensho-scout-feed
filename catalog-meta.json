@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T00:04:23Z",
-  "catalogSha256": "24642aaed89701818e9476a06e6c5db8366824cd627b2961bf9f05108758fd51",
+  "updatedAt": "2026-12-15T00:05:56Z",
+  "catalogSha256": "a4cfcde853c713640d54728e27139488711a90013247538ae5fd3838590a14cf",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -774,9 +774,10 @@
       ]
     },
     "tarui-koho-quiz-202612": {
-      "address": "unknown",
+      "address": "required",
       "actions": [
         "quiz",
+        "survey",
         "form"
       ]
     },
