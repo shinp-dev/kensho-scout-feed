@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T22:20:46Z",
-  "catalogSha256": "b4f5ffee27d619fdfaaaa22e29424b29cefec8149fa65d7e7c9102f3ccf3e2e7",
+  "updatedAt": "2026-12-16T00:03:02Z",
+  "catalogSha256": "2d274ee8338885801d44917fb4a9c04fe2fbf0202377f5907db81a11f417453b",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -829,6 +829,20 @@
       "actions": [
         "membership",
         "survey"
+      ]
+    },
+    "sencomi-web-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "jtb-book-survey-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
       ]
     }
   }
