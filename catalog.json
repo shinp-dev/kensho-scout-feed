@@ -1822,5 +1822,37 @@
     "url": "https://and.kagome.co.jp/article/blog/message/140307/",
     "entry": "https://and.kagome.co.jp/article/blog/message/140307/",
     "direct": true
+  },
+  {
+    "id": "sencomi-web-quiz-202612",
+    "name": "WEB限定読者クイズ 12月号",
+    "owner": "泉北・金剛さやまコミュニティ",
+    "handle": "",
+    "prize": "Starbucks eGift ドリンクチケット500円分",
+    "winners": 3,
+    "end": "2026-12-29T23:59:59+09:00",
+    "result": "",
+    "how": "公式サイト内のクイズを探して全問に回答。フォームに氏名・住所・メールアドレスが必須、電話は任意。当選時はメールで送付。",
+    "free": true,
+    "after": false,
+    "url": "https://sencomi.com/present/nande-namae/",
+    "entry": "https://sencomi.com/present/nande-namae/",
+    "direct": true
+  },
+  {
+    "id": "jtb-book-survey-202612",
+    "name": "図書アンケート 12月末抽選",
+    "owner": "JTBパブリッシング",
+    "handle": "",
+    "prize": "商品券5,000円分（20名）、図書カード500円分（100名）",
+    "winners": 120,
+    "end": "2026-12-31T23:59:59+09:00",
+    "result": "",
+    "how": "公式の図書アンケートに回答。リンク先は『大人の日帰り旅 首都圏 2027』向け。対象図書を持っていなくても応募可。氏名・生年月日・住所・電話番号・メール等が必須。12月末は四半期抽選の区切り。",
+    "free": true,
+    "after": false,
+    "url": "https://jtbpublishing.co.jp/enquete/QA001632/",
+    "entry": "https://jtbpublishing.co.jp/enquete/QA001632/",
+    "direct": true
   }
 ]
