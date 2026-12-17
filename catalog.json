@@ -1870,5 +1870,53 @@
     "url": "https://www.city.maizuru.kyoto.jp/shisei/0000015828.html",
     "entry": "https://www.city.maizuru.kyoto.jp/cmsform/enquete.php?id=246",
     "direct": true
+  },
+  {
+    "id": "oshu-koho-quiz-202612",
+    "name": "広報おうしゅう 12月号 クイズ奥州おもしろ学",
+    "owner": "奥州市",
+    "handle": "",
+    "prize": "図書カード500円分",
+    "winners": 1,
+    "end": "2026-12-23T23:59:59+09:00",
+    "result": "",
+    "how": "衣川に伝わる剣舞のクイズに回答。郵便番号・住所・氏名・年齢・電話番号・広報誌の感想が必須。感想はイニシャルと地域名を添えて掲載される場合あり。12/23まで（時刻の明記なし）。",
+    "free": true,
+    "after": false,
+    "url": "https://www.city.oshu.iwate.jp/johokan/kohooshu/21_2/18055.html",
+    "entry": "https://www.city.oshu.iwate.jp/cgi-bin/inquiry.php/367?page_no=18055",
+    "direct": false
+  },
+  {
+    "id": "fancl-year-end-quiz-202612",
+    "name": "ファンケル 2026年振り返りクイズ",
+    "owner": "ファンケル",
+    "handle": "",
+    "prize": "2026年ファンケルベストアイテム6品",
+    "winners": 20,
+    "end": "2026-12-24T23:59:59+09:00",
+    "result": "",
+    "how": "3つの対象記事からオーナメントを探して、クイズに回答。ファンケルオンラインの無料会員登録・ログインが必要。新規登録時に住所入力が必要で、賞品は会員登録の国内住所へ発送。締切時刻は明記なし。",
+    "free": true,
+    "after": false,
+    "url": "https://www.fancl.co.jp/clip/event/community/2612-year-end/index.html",
+    "entry": "https://www.fancl.co.jp/clip/event/community/2612-year-end/index.html",
+    "direct": false
+  },
+  {
+    "id": "crea-gift-awards-2027",
+    "name": "CREA 贈りもの大賞2027 読者投票",
+    "owner": "文藝春秋 CREA編集部",
+    "handle": "",
+    "prize": "贈りもの大賞2027 ベスト5に入った商品など",
+    "winners": 10,
+    "end": "2027-02-26T23:59:00+09:00",
+    "result": "",
+    "how": "公式の候補一覧から推薦したい商品を選び、フォームで投票。購入・会員登録不要。郵便番号・住所・氏名・フリガナ・電話・メール・年齢・性別・職業が必須。1人1回。",
+    "free": true,
+    "after": false,
+    "url": "https://crea.bunshun.jp/articles/-/60807",
+    "entry": "https://form.bunshun.jp/webapp/wish/org/showEnquete.do?clientid=11761&databaseid=jkr&enqueteid=826",
+    "direct": false
   }
 ]
