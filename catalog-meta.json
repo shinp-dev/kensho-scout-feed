@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:00:56+09:00",
-  "catalogSha256": "439652c315c193cedf8750a83defa0becb3a416cb6dbc33b5f7a8d26e67afd0d",
+  "updatedAt": "2026-12-17T18:26:31+09:00",
+  "catalogSha256": "c0d071c47e74e9cdec0a2dde05fff78b51744b2a6719907df55f52f08a1b27d1",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -846,6 +846,29 @@
       ]
     },
     "maizuru-koho-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "oshu-koho-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "comment",
+        "form"
+      ]
+    },
+    "fancl-year-end-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "quiz",
+        "form"
+      ]
+    },
+    "crea-gift-awards-2027": {
       "address": "required",
       "actions": [
         "survey",
