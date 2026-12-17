@@ -1854,5 +1854,21 @@
     "url": "https://jtbpublishing.co.jp/enquete/QA001632/",
     "entry": "https://jtbpublishing.co.jp/enquete/QA001632/",
     "direct": true
+  },
+  {
+    "id": "maizuru-koho-202612",
+    "name": "広報まいづる12月号 アンケート",
+    "owner": "舞鶴市",
+    "handle": "",
+    "prize": "舞鶴湾の殻付きマガキ小箱",
+    "winners": 10,
+    "end": "2026-12-25T23:59:59+09:00",
+    "result": "",
+    "how": "広報12月号を読み、満足度・関心を持った記事・冬の楽しみ方に回答。応募時に住所・氏名・ふりがな・年齢・電話番号が必須。Webとはがき合計で1人1回。感想等は匿名掲載の場合あり。当選者のみ通知。12/25必着（時刻の明記なし）。",
+    "free": true,
+    "after": false,
+    "url": "https://www.city.maizuru.kyoto.jp/shisei/0000015828.html",
+    "entry": "https://www.city.maizuru.kyoto.jp/cmsform/enquete.php?id=246",
+    "direct": true
   }
 ]
