@@ -1918,5 +1918,21 @@
     "url": "https://crea.bunshun.jp/articles/-/60807",
     "entry": "https://form.bunshun.jp/webapp/wish/org/showEnquete.do?clientid=11761&databaseid=jkr&enqueteid=826",
     "direct": false
+  },
+  {
+    "id": "tdy-remodel-quiz-202612",
+    "name": "TDYリモデルテラス オリジナルグッズ 第2弾",
+    "owner": "TOTO・DAIKEN・YKK AP",
+    "handle": "",
+    "prize": "THERMOSスープジャー、オリジナルブランケット、キャンバスポーチ",
+    "winners": 170,
+    "end": "2026-12-31T23:59:59+09:00",
+    "result": "",
+    "how": "公式ページで希望賞品を選び、サイトを見ながら3問に回答。氏名・メールアドレス必須。住所は当選後のみ。アンケートは任意。国内発送、1人1回、本人が応募（自動応募不可）。12/31まで、締切時刻の明記なし。",
+    "free": true,
+    "after": true,
+    "url": "https://tdy-remodel.com/rf/",
+    "entry": "https://tdy-remodel.com/rf/",
+    "direct": false
   }
 ]
