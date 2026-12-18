@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T18:26:31+09:00",
-  "catalogSha256": "c0d071c47e74e9cdec0a2dde05fff78b51744b2a6719907df55f52f08a1b27d1",
+  "updatedAt": "2026-12-18T09:01:29+09:00",
+  "catalogSha256": "10c7a5c013f89fa62b3788f93ca7f2253770ad9681355db140f9028a8c52de67",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -872,6 +872,13 @@
       "address": "required",
       "actions": [
         "survey",
+        "form"
+      ]
+    },
+    "tdy-remodel-quiz-202612": {
+      "address": "none",
+      "actions": [
+        "quiz",
         "form"
       ]
     }
