@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T09:01:29+09:00",
-  "catalogSha256": "10c7a5c013f89fa62b3788f93ca7f2253770ad9681355db140f9028a8c52de67",
+  "updatedAt": "2026-12-19T09:05:28+09:00",
+  "catalogSha256": "c310465c99c5d3514ea9ea8bae9fbadf50ea3232f9377c8c066f450eb7f30798",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -879,6 +879,61 @@
       "address": "none",
       "actions": [
         "quiz",
+        "form"
+      ]
+    },
+    "note-yearend-two-posts-202612": {
+      "address": "none",
+      "actions": [
+        "membership",
+        "post",
+        "creative"
+      ]
+    },
+    "ja-fujiizu-chime-survey-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "suzuyo-kurashi-winter-202612": {
+      "address": "required",
+      "actions": [
+        "form",
+        "creative"
+      ]
+    },
+    "gatta-reader-267": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "fam-winter-reader-vol50": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "with-mi-koharumamori-202612": {
+      "address": "none",
+      "actions": [
+        "form",
+        "creative"
+      ]
+    },
+    "ishii-nursery-anniversary-202701": {
+      "address": "none",
+      "actions": [
+        "form",
+        "creative"
+      ]
+    },
+    "kirei-navi-press-open-202612": {
+      "address": "none",
+      "actions": [
         "form"
       ]
     }
