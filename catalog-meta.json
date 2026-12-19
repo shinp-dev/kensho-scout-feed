@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T09:05:28+09:00",
-  "catalogSha256": "c310465c99c5d3514ea9ea8bae9fbadf50ea3232f9377c8c066f450eb7f30798",
+  "updatedAt": "2026-12-20T08:59:19+09:00",
+  "catalogSha256": "75661233b2b7175a4fae9ee49501641e924b992d8a73280da9f2ad97c42e860a",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -934,6 +934,57 @@
     "kirei-navi-press-open-202612": {
       "address": "none",
       "actions": [
+        "form"
+      ]
+    },
+    "sapporo-shiroishi-hatsuyume-202701": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "kewpie-takarazuka-202701": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "survey",
+        "form"
+      ]
+    },
+    "mite-net-reader-524": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "wanpetty-newyear-reader-202701": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "chaoo-reader-202701": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "survey",
+        "form"
+      ]
+    },
+    "jbrc-battery-survey-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "ldk-reader-202701": {
+      "address": "required",
+      "actions": [
+        "survey",
         "form"
       ]
     }
