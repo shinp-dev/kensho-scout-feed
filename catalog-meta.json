@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:59:19+09:00",
-  "catalogSha256": "75661233b2b7175a4fae9ee49501641e924b992d8a73280da9f2ad97c42e860a",
+  "updatedAt": "2026-12-20T22:26:08.000+09:00",
+  "catalogSha256": "5a650fa8662b13f6d90ef7e6675c3f72ce51fdeb8cbfe217570b17f3f79712c2",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -985,6 +985,34 @@
       "address": "required",
       "actions": [
         "survey",
+        "form"
+      ]
+    },
+    "ja-gamagori-kirameki-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "hokuriku-denkihoan-310-quiz": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "ja-tokyo-agripark-strawberry-028": {
+      "address": "none",
+      "actions": [
+        "form"
+      ]
+    },
+    "asahi-kasei-saran-quiz-web-2026": {
+      "address": "required",
+      "actions": [
+        "quiz",
         "form"
       ]
     }
