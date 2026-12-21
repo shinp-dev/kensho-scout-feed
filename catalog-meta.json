@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:26:08.000+09:00",
-  "catalogSha256": "5a650fa8662b13f6d90ef7e6675c3f72ce51fdeb8cbfe217570b17f3f79712c2",
+  "updatedAt": "2026-12-21T09:01:52.000+09:00",
+  "catalogSha256": "54f35889c0584ea47ca0c038df6fc19d41f1c25e69bd298999905e041b0541c8",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1013,6 +1013,35 @@
       "address": "required",
       "actions": [
         "quiz",
+        "form"
+      ]
+    },
+    "kanagawa-tayori-kanyaonote-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "harimarche-hakofuku-2027": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "nichinantv-present-60-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "tamura-reader-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
         "form"
       ]
     }
