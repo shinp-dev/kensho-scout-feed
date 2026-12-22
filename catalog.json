@@ -2299,4 +2299,7 @@
     "entry": "https://apply.e-tumo.jp/tamuracity-online-u/offer/userLoginDispNon?tempSeq=1850",
     "direct": false
   }
+,
+  {"id":"housefoods-proquality-quiz-202612","name":"とっておきプロクオ Webクイズ","owner":"ハウス食品","prize":"プロ クオリティ カレー（中辛・まろやかブレンド）・ハヤシのセット","winners":50,"end":"2027-01-25T23:59:59+09:00","how":"公式特設ページをヒントにクイズとアンケートに回答。応募時に郵便番号・住所、氏名・フリガナ、電話番号が必須。国内在住・国内配送。1月25日締切、時刻の明記なし。","url":"https://housefoods.jp/products/special/proquality/promo.html","entry":"https://form.qooker.jp/Q/auto/ja/housecurrycp/receiver/","free":true,"after":false,"direct":false},
+  {"id":"ebara-dekapo-cushion-202611","name":"プチッと鍋 デカポクッション Webクイズ","owner":"エバラ食品","prize":"プチッと鍋 デカポクッション","winners":300,"end":"2027-01-08T23:59:00+09:00","how":"公式ページのWebフォームでクイズに回答。応募時に郵便番号・住所、氏名、電話番号が必須。国内在住・国内配送。","url":"https://www.ebarafoods.com/campaign/dekapocushioncp202611/","entry":"https://www.ebarafoods.com/campaign/dekapocushioncp202611/","free":true,"after":false,"direct":false}
 ]
