@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:01:52.000+09:00",
-  "catalogSha256": "54f35889c0584ea47ca0c038df6fc19d41f1c25e69bd298999905e041b0541c8",
+  "updatedAt": "2026-12-22T09:06:47.000+09:00",
+  "catalogSha256": "9bd027e587d80010688faa952a8a9cdab3f60f48b5c774709adb1729d5e5c60a",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1042,6 +1042,21 @@
       "actions": [
         "quiz",
         "survey",
+        "form"
+      ]
+    },
+    "housefoods-proquality-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "ebara-dekapo-cushion-202611": {
+      "address": "required",
+      "actions": [
+        "quiz",
         "form"
       ]
     }
