@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T09:06:47.000+09:00",
-  "catalogSha256": "9bd027e587d80010688faa952a8a9cdab3f60f48b5c774709adb1729d5e5c60a",
+  "updatedAt": "2026-12-24T09:07:49+09:00",
+  "catalogSha256": "431f8b74de84457a31e99017c9873846dcf54a79e873e2759dc81709459459f9",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1057,6 +1057,13 @@
       "address": "required",
       "actions": [
         "quiz",
+        "form"
+      ]
+    },
+    "zennoh-niigata-sansai-202612": {
+      "address": "required",
+      "actions": [
+        "survey",
         "form"
       ]
     }
