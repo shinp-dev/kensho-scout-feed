@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:07:49+09:00",
-  "catalogSha256": "431f8b74de84457a31e99017c9873846dcf54a79e873e2759dc81709459459f9",
+  "updatedAt": "2026-12-24T21:48:50+09:00",
+  "catalogSha256": "bba23430723e214015d5b9d35263e45048c1a8f9c7b01563a0512cb193b2aa59",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1064,6 +1064,42 @@
       "address": "required",
       "actions": [
         "survey",
+        "form"
+      ]
+    },
+    "earfun-omikuji-202612": {
+      "address": "none",
+      "actions": [
+        "form",
+        "other"
+      ]
+    },
+    "morinaga-in-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "quiz",
+        "form"
+      ]
+    },
+    "mitsubishi-cme-circular-quiz-202611": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "quiz",
+        "other"
+      ]
+    },
+    "tvguide-bigp-2027": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "moranbong-sukiyaki-shabu-202612": {
+      "address": "required",
+      "actions": [
         "form"
       ]
     }
