@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T21:48:50+09:00",
-  "catalogSha256": "bba23430723e214015d5b9d35263e45048c1a8f9c7b01563a0512cb193b2aa59",
+  "updatedAt": "2026-12-25T09:08:29+09:00",
+  "catalogSha256": "19426a0daa3a04bf6cea76d0744bc8e1dd59e8f2fd66f073863280a20a909652",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1100,6 +1100,45 @@
     "moranbong-sukiyaki-shabu-202612": {
       "address": "required",
       "actions": [
+        "form"
+      ]
+    },
+    "yotsuba-60th-quiz-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "kibun-osechi-photo-web-202612": {
+      "address": "required",
+      "actions": [
+        "photo",
+        "survey",
+        "form"
+      ]
+    },
+    "nipponham-kisosaki-hamburg-202612": {
+      "address": "none",
+      "actions": [
+        "form",
+        "other"
+      ]
+    },
+    "kikkoman-memory-quiz-2027": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "membership",
+        "survey",
+        "form"
+      ]
+    },
+    "taiju-sumikko-100th-202612": {
+      "address": "required",
+      "actions": [
+        "quiz",
         "form"
       ]
     }
