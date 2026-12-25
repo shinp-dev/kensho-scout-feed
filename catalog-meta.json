@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T09:08:29+09:00",
-  "catalogSha256": "19426a0daa3a04bf6cea76d0744bc8e1dd59e8f2fd66f073863280a20a909652",
+  "updatedAt": "2026-12-25T18:43:39+09:00",
+  "catalogSha256": "3250fff14def5fcf1845259ef08f58e514aa0653f1238419632b0f95e6def838",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1139,6 +1139,56 @@
       "address": "required",
       "actions": [
         "quiz",
+        "form"
+      ]
+    },
+    "fujitv-otoshidama-2027": {
+      "address": "none",
+      "actions": [
+        "other",
+        "form"
+      ]
+    },
+    "manekineko-tabikuji-202612": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "asoppa-otoshidama-2027": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "sado-line-survey-202612": {
+      "address": "none",
+      "actions": [
+        "line",
+        "survey"
+      ]
+    },
+    "nadia-koyadofu-202612": {
+      "address": "unknown",
+      "actions": [
+        "form",
+        "survey"
+      ]
+    },
+    "crea-kai-kusatsu-202612": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "asahigf-guou-202612": {
+      "address": "unknown",
+      "actions": [
+        "membership",
+        "survey",
         "form"
       ]
     }
