@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T18:43:39+09:00",
-  "catalogSha256": "3250fff14def5fcf1845259ef08f58e514aa0653f1238419632b0f95e6def838",
+  "updatedAt": "2026-12-26T09:02:54+09:00",
+  "catalogSha256": "baf151be25f284e6447743637aa64f2675ab62aae7dbcb18580af38fd6effba1",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1189,6 +1189,39 @@
       "actions": [
         "membership",
         "survey",
+        "form"
+      ]
+    },
+    "iwate-graph-798-reader": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "kanagawa-sagami-water-101": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "delta-locabo-10th-round2": {
+      "address": "none",
+      "actions": [
+        "form"
+      ]
+    },
+    "vixen-stk-101-chair": {
+      "address": "required",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "crea-pgm-okinawa-stay-202702": {
+      "address": "required",
+      "actions": [
         "form"
       ]
     }
