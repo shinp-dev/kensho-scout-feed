@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T09:02:54+09:00",
-  "catalogSha256": "baf151be25f284e6447743637aa64f2675ab62aae7dbcb18580af38fd6effba1",
+  "updatedAt": "2026-12-27T09:10:19+09:00",
+  "catalogSha256": "35d754b1eb708489022ab62d902460c91868ed81261f75b3d6e488a2ad89940e",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1220,6 +1220,38 @@
       ]
     },
     "crea-pgm-okinawa-stay-202702": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "linemo-newt-yearend-2026": {
+      "address": "none",
+      "actions": [
+        "form"
+      ]
+    },
+    "tokubai-newyear-gift-2027-vol1": {
+      "address": "none",
+      "actions": [
+        "form",
+        "other"
+      ]
+    },
+    "ibaraki-tabeyou-626-strawberry": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "newt-tabimikuji-2027": {
+      "address": "none",
+      "actions": [
+        "other"
+      ]
+    },
+    "anicom-wonderful-newyear-2027": {
       "address": "required",
       "actions": [
         "form"
