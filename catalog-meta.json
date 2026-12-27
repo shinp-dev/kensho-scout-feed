@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T09:10:19+09:00",
-  "catalogSha256": "35d754b1eb708489022ab62d902460c91868ed81261f75b3d6e488a2ad89940e",
+  "updatedAt": "2026-12-28T08:59:24+09:00",
+  "catalogSha256": "4ab53b388b9ab1f714a0c9204df69e25c9e4c18808cd201cc73a8bda47949479",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1254,6 +1254,34 @@
     "anicom-wonderful-newyear-2027": {
       "address": "required",
       "actions": [
+        "form"
+      ]
+    },
+    "tokyogrown-strawberry-254-202612": {
+      "address": "none",
+      "actions": [
+        "quiz",
+        "form"
+      ]
+    },
+    "marinfood-catalana-202701": {
+      "address": "required",
+      "actions": [
+        "form"
+      ]
+    },
+    "gigazine-winter-2026-survey": {
+      "address": "none",
+      "actions": [
+        "survey",
+        "form"
+      ]
+    },
+    "tv-tokyo-inocchi-otoshidama-2027": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "quiz",
         "form"
       ]
     }
