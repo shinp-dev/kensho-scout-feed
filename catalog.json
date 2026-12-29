@@ -2835,5 +2835,21 @@
     "handle": "",
     "result": "",
     "free": true
+  },
+  {
+    "id": "ja-shimane-kamiari-negi-202701",
+    "name": "JAしまね 懸賞生活 1月",
+    "owner": "JAしまね",
+    "prize": "出雲 神在ねぎ 約3kg",
+    "winners": 5,
+    "end": "2027-01-27T23:59:59+09:00",
+    "how": "公式応募フォームで応募。過去当選者対象外、1人1回。氏名・住所・電話番号・メール・職業・性別・年齢・県内農業生産者への応援メッセージが必須。個人情報は抽選・通知・発送等の目的。締切時刻の明記なし。",
+    "after": false,
+    "url": "https://ja-shimane.jp/archives/6973/",
+    "entry": "https://pro.form-mailer.jp/fms/78a648d6358611",
+    "direct": true,
+    "handle": "",
+    "result": "",
+    "free": true
   }
 ]
