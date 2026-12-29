@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:59:24+09:00",
-  "catalogSha256": "4ab53b388b9ab1f714a0c9204df69e25c9e4c18808cd201cc73a8bda47949479",
+  "updatedAt": "2026-12-29T09:06:19+09:00",
+  "catalogSha256": "537e383cba0c3a3b72c4be444c8543b59a024f1c8d3dda99d1dcb982b5d22c45",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1283,6 +1283,13 @@
         "membership",
         "quiz",
         "form"
+      ]
+    },
+    "ja-shimane-kamiari-negi-202701": {
+      "address": "required",
+      "actions": [
+        "form",
+        "comment"
       ]
     }
   }
