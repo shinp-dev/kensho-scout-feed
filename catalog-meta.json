@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T09:06:19+09:00",
-  "catalogSha256": "537e383cba0c3a3b72c4be444c8543b59a024f1c8d3dda99d1dcb982b5d22c45",
+  "updatedAt": "2026-12-30T09:46:07+09:00",
+  "catalogSha256": "05879d3170a8b376df52c978b13fe3edbc2a3240d3434c458ceed1c3a0d0004a",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1290,6 +1290,14 @@
       "actions": [
         "form",
         "comment"
+      ]
+    },
+    "apa-coast-2027": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "quiz",
+        "form"
       ]
     }
   }
