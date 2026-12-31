@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:05:30+09:00",
-  "catalogSha256": "8ac97cd771f6c0788d419e083d6018891ede17be380400f120ec21a40c33bfa4",
+  "updatedAt": "2027-01-01T08:59:08+09:00",
+  "catalogSha256": "05becad9119bb7f7458943cd2887b26d770d66f81652e82aaff5bc93b23fd963",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1319,6 +1319,14 @@
       "address": "none",
       "actions": [
         "membership",
+        "form"
+      ]
+    },
+    "at-yokohama-newgrand-otoshidama-2027": {
+      "address": "none",
+      "actions": [
+        "line",
+        "survey",
         "form"
       ]
     }
