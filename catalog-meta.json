@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T09:46:07+09:00",
-  "catalogSha256": "05879d3170a8b376df52c978b13fe3edbc2a3240d3434c458ceed1c3a0d0004a",
+  "updatedAt": "2026-12-31T09:05:30+09:00",
+  "catalogSha256": "8ac97cd771f6c0788d419e083d6018891ede17be380400f120ec21a40c33bfa4",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1297,6 +1297,28 @@
       "actions": [
         "membership",
         "quiz",
+        "form"
+      ]
+    },
+    "fukuoka-kendayori-177-202701": {
+      "address": "required",
+      "actions": [
+        "quiz",
+        "survey",
+        "form"
+      ]
+    },
+    "mochikichi-usuyaki-salad-4-202612": {
+      "address": "required",
+      "actions": [
+        "membership",
+        "form"
+      ]
+    },
+    "tabiiro-monami-kobako-202612": {
+      "address": "none",
+      "actions": [
+        "membership",
         "form"
       ]
     }
