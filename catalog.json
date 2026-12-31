@@ -2918,5 +2918,22 @@
     "entry": "https://campaign.tabiiro.jp/campaigns/uwajima-u-mo261205/",
     "direct": false,
     "postStyle": "custom"
+  },
+  {
+    "id": "at-yokohama-newgrand-otoshidama-2027",
+    "name": "アットヨコハマ 新春お年玉プレゼント2027",
+    "owner": "株式会社アットヨコハマ",
+    "handle": "",
+    "prize": "ホテルニューグランド利用券5,000円分（1,000円券×5枚）",
+    "winners": 5,
+    "end": "2027-01-11T23:59:00+09:00",
+    "result": "",
+    "how": "公式LINEを友だち追加（既存・新規可）し、キャンペーンから観光アンケートに回答。応募時はメールアドレスと性別・居住地等のアンケート、住所・氏名・電話は当選後の発送用フォーム。購入・有料サービス不要、1人1回。1月中旬当選メール、当選者フォームは1/24 23:59まで。賞品有効期限は発行日から3年。",
+    "free": true,
+    "after": true,
+    "url": "https://www.at-yokohama.net/features/491",
+    "entry": "https://www.at-yokohama.net/features/491",
+    "direct": false,
+    "postStyle": "custom"
   }
 ]
