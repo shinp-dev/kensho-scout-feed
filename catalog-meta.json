@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:59:08+09:00",
-  "catalogSha256": "05becad9119bb7f7458943cd2887b26d770d66f81652e82aaff5bc93b23fd963",
+  "updatedAt": "2027-01-02T09:10:47+09:00",
+  "catalogSha256": "25c818935cf4a9060b22a1c0053f8f0bdf393cd630f1f0da51d28fdbce3fc6a8",
   "items": {
     "kao-fullmoon-202612": {
       "address": "none",
@@ -1326,6 +1326,14 @@
       "address": "none",
       "actions": [
         "line",
+        "survey",
+        "form"
+      ]
+    },
+    "marumiya-hatsuyume-quiz-2027": {
+      "address": "required",
+      "actions": [
+        "quiz",
         "survey",
         "form"
       ]
