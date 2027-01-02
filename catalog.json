@@ -2935,5 +2935,22 @@
     "entry": "https://www.at-yokohama.net/features/491",
     "direct": false,
     "postStyle": "custom"
+  },
+  {
+    "id": "marumiya-hatsuyume-quiz-2027",
+    "name": "丸美屋 創業100周年 家族の初夢キャンペーン（クイズ）",
+    "owner": "丸美屋食品工業",
+    "handle": "",
+    "prize": "現金100万円（5名）・100周年記念ふりかけ（100名、自動応募）",
+    "winners": 5,
+    "end": "2027-02-15T23:59:00+09:00",
+    "result": "",
+    "how": "公式WEBフォームで3桁のクイズとアンケート6問に回答。氏名・ふりがな・性別（回答しない可）・誕生年・郵便番号・住所・電話番号必須。WEBは1人1回、購入不要。現金当選者は3月下旬連絡、所得税源泉徴収票作成のためマイナンバー提供が必要。ふりかけは6月中旬発送。",
+    "free": true,
+    "after": false,
+    "url": "https://cp.marumiya.co.jp/newyear/op.html",
+    "entry": "https://cp.marumiya.co.jp/newyear/form.php",
+    "direct": true,
+    "postStyle": "custom"
   }
 ]
